@@ -1,0 +1,3 @@
+The history of computer science began long before the modern discipline of computer science, usually appearing in forms like mathematics or physics. The Antikythera mechanism is believed to be the earliest known mechanical analog computer. 
+
+In the 1930s, Alan Turing formalized the concepts of algorithm and computation with the Turing machine. This invention is widely considered the foundation of theoretical computer science. Modern string matching algorithms, such as those developed by Knuth, Morris, and Pratt, rely heavily on these early foundational theories to optimize search times.
